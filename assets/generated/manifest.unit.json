@@ -370,90 +370,6 @@
    "qa": "pass"
   },
   {
-   "id": "deco_grain_silo",
-   "group": "deco_grain_silo",
-   "file": "deco_grain_silo.png",
-   "kind": "single",
-   "native": 56,
-   "frames": 1,
-   "frame_w": 31,
-   "frame_h": 60,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_wooden_bin",
-   "group": "deco_wooden_bin",
-   "file": "deco_wooden_bin.png",
-   "kind": "single",
-   "native": 56,
-   "frames": 1,
-   "frame_w": 49,
-   "frame_h": 60,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_ladder",
-   "group": "deco_ladder",
-   "file": "deco_ladder.png",
-   "kind": "single",
-   "native": 52,
-   "frames": 1,
-   "frame_w": 41,
-   "frame_h": 56,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_scale_beam",
-   "group": "deco_scale_beam",
-   "file": "deco_scale_beam.png",
-   "kind": "single",
-   "native": 48,
-   "frames": 1,
-   "frame_w": 52,
-   "frame_h": 45,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_grain_sack",
-   "group": "deco_grain_sack",
-   "file": "deco_grain_sack.png",
-   "kind": "single",
-   "native": 48,
-   "frames": 1,
-   "frame_w": 50,
-   "frame_h": 52,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_broom",
-   "group": "deco_broom",
-   "file": "deco_broom.png",
-   "kind": "single",
-   "native": 44,
-   "frames": 1,
-   "frame_w": 27,
-   "frame_h": 48,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "deco_measuring_scoop",
-   "group": "deco_measuring_scoop",
-   "file": "deco_measuring_scoop.png",
-   "kind": "single",
-   "native": 40,
-   "frames": 1,
-   "frame_w": 44,
-   "frame_h": 28,
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
    "id": "keyart_home",
    "file": "keyart_home.png",
    "kind": "image",
@@ -467,22 +383,6 @@
     "outline",
     "transparency",
     "alignment"
-   ],
-   "attempts": 1,
-   "qa": "pass"
-  },
-  {
-   "id": "mechanic_disc",
-   "group": "mechanic_disc",
-   "file": "mechanic_disc.png",
-   "kind": "single",
-   "native": 128,
-   "frames": 1,
-   "frame_w": 132,
-   "frame_h": 131,
-   "qa_skip": [
-    "density",
-    "outline"
    ],
    "attempts": 1,
    "qa": "pass"
